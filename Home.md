@@ -1,3 +1,3 @@
 [Facebook](https://facebook.com)
-[Snaopshat](https://snapshat.com)
+[Snapshat](https://snapshat.com)
 [Twitter](https://twitter.com)
